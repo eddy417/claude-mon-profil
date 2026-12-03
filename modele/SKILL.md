@@ -66,6 +66,14 @@ Sans consigne particulière : mise en page sobre et aérée, beaucoup de blanc, 
 - **Portails où il reçoit des demandes :** {{PORTAILS}}
 - **Courtier recommandé :** {{COURTIER}}
 
+## Mes fichiers
+
+Les fichiers partagés par tous ses outils. « pas encore créé » : l'outil qui en a besoin le crée, puis propose de mettre son lien ici.
+
+- **Google Sheet « Mon fichier immobilier »** (onglets Acheteurs, Visites, Estimations, Mandats, Liste chaude) : {{LIEN_FICHIER}}
+- **Dossier Drive « Clients »** (une fiche par client) : {{LIEN_CLIENTS}}
+- **Dossier Drive « Dossiers de vente »** (un dossier par bien) : {{LIEN_DOSSIERS_VENTE}}
+
 ## Ses modèles
 
 Dans le dossier `modeles/` de ce skill. Quand un outil a besoin d'un modèle, pars du sien s'il existe.

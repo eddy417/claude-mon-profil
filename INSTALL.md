@@ -63,7 +63,7 @@ Après la dernière question, fais-lui un récapitulatif en liste courte et dema
 ## Étape 4 : préparer les fichiers
 
 Crée le dossier `mon-profil/` :
-- `SKILL.md` : le modèle (adresse plus haut), où tu remplaces chaque `{{...}}` par ce que tu as appris et ses réponses. Pour ce qu'il n'a pas donné, écris « non renseigné ». Vérifie qu'il ne reste aucun `{{` dans le fichier et que la ligne `description` fait moins de 200 caractères.
+- `SKILL.md` : le modèle (adresse plus haut), où tu remplaces chaque `{{...}}` par ce que tu as appris et ses réponses. Pour ce qu'il n'a pas donné, écris « non renseigné ». Pour « Mes fichiers » : cherche dans son Drive un Google Sheet « Mon fichier immobilier », un dossier « Clients » et un dossier « Dossiers de vente » ; mets leur lien s'ils existent, sinon « pas encore créé ». Vérifie qu'il ne reste aucun `{{` dans le fichier et que la ligne `description` fait moins de 200 caractères.
 - `logo.png` (ou `.jpg`, `.svg`) : son logo, s'il l'a envoyé.
 - `charte.pdf` (ou le format reçu) : sa charte, s'il l'a envoyée.
 - `modeles/` : un fichier par modèle, nommé clairement (`mail-type-acheteur.md`, `fiche-bien.pdf`, `liste-pieces-vente.pdf`…). Pour les modèles tirés de ses mails, écris-les en texte dans un `.md`.
