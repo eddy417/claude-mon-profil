@@ -1,0 +1,73 @@
+---
+name: mon-profil
+description: Profil de {{PRENOM}} {{NOM}}, conseiller immobilier : identité, signature, charte graphique, style d'écriture, modèles. À lire avant d'écrire un mail ou un document en son nom.
+---
+
+# Mon profil – {{PRENOM}} {{NOM}}
+
+Lis ce profil **avant d'écrire un mail, un message ou un document au nom de {{PRENOM}}**, et avant d'installer un outil pour lui. Ne lui redemande jamais une information qui est ici.
+
+Si une information a changé, ou s'il en donne une nouvelle qui servira ailleurs (nouveau courtier, nouveau modèle), propose-lui de mettre à jour ce profil : modifie ce fichier, refais l'archive `mon-profil.zip` et donne-la-lui à réimporter.
+
+## Identité
+
+- **Nom :** {{PRENOM}} {{NOM}}
+- **Réseau ou agence :** {{RESEAU}}
+- **Secteur :** {{SECTEUR}}
+- **Téléphone :** {{TELEPHONE}}
+- **Mail :** {{EMAIL}}
+- **Site ou page :** {{SITE}}
+- **Jours et horaires de travail :** {{HORAIRES}}
+
+## Signature
+
+À mettre en bas de chaque mail, telle quelle :
+
+```
+{{SIGNATURE}}
+```
+
+## Style d'écriture
+
+Appris dans ses mails envoyés. Écris comme lui.
+
+- **Avec les clients :** {{TUTOIEMENT_CLIENTS}}
+- **Avec les collègues et partenaires :** {{TUTOIEMENT_COLLEGUES}}
+- **Ouverture habituelle :** {{OUVERTURE}}
+- **Formule de fin habituelle :** {{FIN}}
+- **Longueur :** {{LONGUEUR}}
+- **Ton :** {{TON}}
+- **Emojis :** {{EMOJIS}}
+- **Mise en forme :** {{MISE_EN_FORME}}
+- **Expressions qui reviennent :** {{EXPRESSIONS}}
+
+Deux extraits qui lui ressemblent :
+
+> {{EXTRAIT_1}}
+
+> {{EXTRAIT_2}}
+
+**À ne jamais faire :** {{JAMAIS}}
+
+## Charte graphique
+
+Pour tout document, fiche, PDF ou visuel fait pour lui.
+
+- **Logo :** le fichier `{{FICHIER_LOGO}}` de ce skill, en haut à gauche.
+- **Couleurs :** {{COULEURS}}. La première pour les titres, la deuxième pour les encadrés et les accents.
+- **Police :** {{POLICE}}.
+- **Charte complète :** {{FICHIER_CHARTE}}.
+- **Autres consignes :** {{CHARTE_AUTRES}}.
+
+Sans consigne particulière : mise en page sobre et aérée, beaucoup de blanc, titres en gras.
+
+## Activité
+
+- **Portails où il reçoit des demandes :** {{PORTAILS}}
+- **Courtier recommandé :** {{COURTIER}}
+
+## Ses modèles
+
+Dans le dossier `modeles/` de ce skill. Quand un outil a besoin d'un modèle, pars du sien s'il existe.
+
+{{LISTE_MODELES}}
