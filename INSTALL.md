@@ -80,14 +80,14 @@ Aucune donnée de client dans ces fichiers : remplace noms, adresses et coordonn
 
 ## Étape 6 : tester
 
-Montre-lui que ça marche : écris, avec son profil, un mail court de réponse à un acheteur fictif qui demande une visite. Demande-lui : « Est-ce que ça sonne comme vous ? » Si non, corrige la partie style du profil, refais l'archive et donne-lui la nouvelle version.
+Montre-lui que ça marche : écris, avec son profil, un mail court de réponse à un acheteur fictif qui demande une visite. Demande-lui : « Est-ce que ça sonne comme vous ? » Si non, corrige la partie style du profil : enregistre la mise à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill ») ; sinon refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne). Demande-lui ensuite de vérifier dans **Personnaliser → Skills** que la nouvelle version est bien là.
 
 ## Étape 7 : conclure
 
 Termine par un message court :
 - son profil est prêt ; tous les outils Ariane Academy le liront ;
 - il peut maintenant installer ses outils, en commençant par le Bilan du matin : `https://github.com/eddy417/claude-bilan-du-matin` ;
-- pour le modifier : « mets à jour mon profil : nouveau téléphone 06… », « ajoute ce modèle à mon profil ». Claude refait le fichier, il le réimporte en un clic.
+- pour le modifier : **Personnaliser → Skills**, menu **⋯** à côté de « mon-profil », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« nouveau téléphone 06… », « ajoute ce modèle »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer. Tous ses outils suivent.
 
 ## Règles
 

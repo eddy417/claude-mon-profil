@@ -7,7 +7,7 @@ description: Profil de {{PRENOM}} {{NOM}}, conseiller immobilier : identité, si
 
 Lis ce profil **avant d'écrire un mail, un message ou un document au nom de {{PRENOM}}**, et avant d'installer un outil pour lui. Ne lui redemande jamais une information qui est ici.
 
-Si une information a changé, ou s'il en donne une nouvelle qui servira ailleurs (nouveau courtier, nouveau modèle), propose-lui de mettre à jour ce profil : modifie ce fichier, refais l'archive `mon-profil.zip` et donne-la-lui à réimporter.
+Si une information a changé, ou s'il en donne une nouvelle qui servira ailleurs (nouveau courtier, nouveau modèle), propose-lui de mettre à jour ce profil. Mets-le à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill »). Sinon, donne-lui la nouvelle version (archive `mon-profil.zip`) à importer, et rappelle-lui le plus simple pour la prochaine fois : **Personnaliser → Skills → ⋯ → Modifier avec Claude**.
 
 ## Identité
 

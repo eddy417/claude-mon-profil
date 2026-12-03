@@ -43,7 +43,7 @@ Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-prof
 ## Bon à savoir
 
 - **Claude ne garde aucune donnée de vos clients** dans votre profil : seulement votre style, avec des exemples anonymisés.
-- **Pour modifier votre profil** : écrivez à Claude « mets à jour mon profil : nouveau téléphone 06… » ou « ajoute ce modèle à mon profil ». Il refait le fichier, vous le réimportez en un clic, et tous vos outils suivent.
+- **Pour modifier** : dans l'app Claude, **Personnaliser → Skills**, menu **⋯** à côté de « mon-profil », puis **Modifier avec Claude**. Dites ce qu'il faut changer (« nouveau téléphone 06… », « ajoute ce modèle ») : c'est enregistré tout de suite. Vous pouvez aussi le demander dans une conversation ; Claude propose la mise à jour avec un bouton à cliquer. Tous vos outils suivent.
 
 ---
 
