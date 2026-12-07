@@ -11,6 +11,8 @@ Avant d'installer vos outils Claude, installez **votre profil**. Claude y range 
 
 Ensuite, chaque outil Ariane Academy lit votre profil. **Vous ne répondez plus jamais deux fois aux mêmes questions**, et tous vos mails et documents vous ressemblent.
 
+📘 **Le guide complet en PDF** (profil, 16 outils, Claude dans Chrome) : [télécharger le guide d'installation](https://github.com/eddy417/claude-mon-profil/raw/main/guide/Guide-installation-assistant-immobilier-Claude.pdf)
+
 ## Ce qu'il vous faut
 
 - Un abonnement **Claude Pro** (ou plus).
