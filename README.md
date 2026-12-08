@@ -35,7 +35,19 @@ Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-prof
 
 ## Ensuite, installez vos outils
 
-Dans une nouvelle conversation Cowork pour chaque outil, collez le message de l'outil. Commencez par ceux qui vous font gagner le plus de temps : Bilan du matin, Réponse aux acheteurs, Fiche bien, Dossier de vente.
+Dans une nouvelle conversation Cowork pour chaque outil, collez le message de l'outil. Commencez par ceux qui vous font gagner le plus de temps : Fichier clients, Publier un post, Bilan du matin, Réponse aux acheteurs.
+
+📗 **Le guide de démarrage en PDF** (profil, fichier clients, publier un post) : [télécharger le guide](https://github.com/eddy417/claude-mon-profil/raw/main/guide/Guide-3-premiers-assistants-Claude.pdf)
+
+**[📇 Fichier clients](https://github.com/eddy417/claude-fichier-clients)** – Tous vos contacts dans un seul fichier, et qui relancer en premier
+```
+Installe le Fichier clients depuis https://github.com/eddy417/claude-fichier-clients : lis le fichier https://raw.githubusercontent.com/eddy417/claude-fichier-clients/main/INSTALL.md et suis ses étapes.
+```
+
+**[📣 Publier un post](https://github.com/eddy417/claude-publier-post)** – Un post écrit et publié sur LinkedIn, Facebook et votre fiche Google
+```
+Installe Publier un post depuis https://github.com/eddy417/claude-publier-post : lis le fichier https://raw.githubusercontent.com/eddy417/claude-publier-post/main/INSTALL.md et suis ses étapes.
+```
 
 **[☀️ Bilan du matin](https://github.com/eddy417/claude-bilan-du-matin)** – Chaque matin, un mail avec vos RDV, mails urgents, acheteurs sans réponse et relances
 ```
